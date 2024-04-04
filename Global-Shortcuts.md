@@ -10,5 +10,7 @@ This is the current list of keyboard shortcuts available within the GameScript a
    * Copy
  * control+v / command+v
    * Paste
+ * control+r / command+r
+   * Reload the application
  * backspace
    * If you have any nodes/edges selected, they will be deleted.
