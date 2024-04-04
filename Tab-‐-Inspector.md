@@ -1,0 +1,2 @@
+![Inspector](https://github.com/ShortSleeveStudio/GameScriptDocumentation/blob/main/.github/inspector.png)
+The Inspector is where information about an object you have in focus will show up. It will display different fields based on which object you are currently inspecting.
