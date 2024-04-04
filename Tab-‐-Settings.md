@@ -34,11 +34,25 @@ Actors are the entities in your game that participate in conversations. You can 
 
 Actors' names are localized in case you want to display them differently depending on which locale is being used.
 
-
 ### Localization
+![Localization Editor](https://github.com/ShortSleeveStudio/GameScriptDocumentation/blob/main/.github/settings-localization.png)
+Here you can create the locales you expect your game to be supporting. Each locale you create will add an additional column to your localization tables where localized content for that locale to go.
 
 ### Conversations
+![Conversation Settings](https://github.com/ShortSleeveStudio/GameScriptDocumentation/blob/main/.github/conversations.png)
+
 #### Default Graph Orientation
+This determines which orientation to use by default for new conversations you create.
+
 #### Default Graph Auto-Layout
+This determines whether auto-layout should be enabled by default for new conversations you create.
+
 #### Filters
+Here you can create different "filters" for the Conversation Finder. You are likely to have many conversations, and so the purpose of filters is to allow you to "filter" conversations in the Conversation Finder so that you only have to view the relevant subset of conversations you’re interested in.
+
+You might have filters for "Act", "Location", and "Type" where act represents acts of the game, location represents where the conversation takes place, and type represents the type of conversation (interaction, description, etc.).
+
+It's up to you how you organize your conversations, but filters are there to help. 
+
 #### Custom Node Properties
+Custom node properties are textual, numeric, or boolean values you can arbitrarily associate with nodes in your conversation graphs. You can use these however you wish and they're accessible at runtime.
