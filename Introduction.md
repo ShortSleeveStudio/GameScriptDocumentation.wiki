@@ -13,7 +13,7 @@ Once you’ve crafted a number of conversations, you can export them as an SQLit
   * "Hideable" connections to keep the graph clean
   * Custom node properties (strings, booleans, numbers)
 * Logic
-  * Languages - (see Routines)
+  * Languages - (see [Routines](https://github.com/ShortSleeveStudio/GameScriptDocumentation/wiki/Routines))
     * Unity - C#
     * Unreal - C++ (COMING SOON)
     * Auto-Complete
