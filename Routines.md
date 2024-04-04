@@ -62,5 +62,8 @@ We've also added the @node keyword with can send your code a reference to the cu
 ->
 ```
 
+#### Message Bus
+Each game engine plugin we write will have the concept of a "flag bus" for each conversation being executed. With the flag bus, you can set flags outside of an executing routine so that your routines can wait for external events to occur before proceeding.
+
 
 
