@@ -1,4 +1,9 @@
 ![What is GameScript?](https://github.com/ShortSleeveStudio/GameScriptDocumentation/blob/main/.github/what-is-gamescript.png)
+# IMPORTANT NOTE
+We are currently working on GameScript version 0.0.0. The application is in beta and as such, there are likely a number of nasty bugs lurking in wait. If you should encounter any of them, please feel free to log them here on GitHub. 
+
+Also, while we will try to minimize breaking changes, we cannot guarantee their absence as we work to complete the beta.
+
 ## What is GameScript?
 GameScript is a standalone application for Windows, Mac, and Linux that allows you to craft branching dialogue trees for use in games. We support custom logic to gate access to nodes based on your game state and we also support writing custom logic that executes as your dialogue trees (conversations) run in game.
 
@@ -25,7 +30,11 @@ Once you’ve crafted a number of conversations, you can export them as an SQLit
 * Multiplayer
   * When you use Postgres as the backend, GameScript supports multiple users at the same time.
 
-### IMPORTANT NOTE
-We are currently working on GameScript version 0.0.0. The application is in beta and as such, there are likely a number of nasty bugs lurking in wait. If you should encounter any of them, please feel free to log them here on GitHub. 
+## Supported Platforms
+GameScript currently runs on the following operating systems.
+| Platform      | Versions                                                               |
+| ------------- | -------------                                                          |
+| Windows       | 7 and above                                                            |
+| macOS         | Catalina 10.15 or later                                                |
+| Linux         | 64-bit Ubuntu 18.04+, Debian 10+, openSUSE 15.5+, or Fedora Linux 38+  |
 
-Also, while we will try to minimize breaking changes, we cannot guarantee their absence as we work to complete the beta.
