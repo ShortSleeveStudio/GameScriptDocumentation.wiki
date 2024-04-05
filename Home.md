@@ -1,8 +1,12 @@
 ![What is GameScript?](https://github.com/ShortSleeveStudio/GameScriptDocumentation/blob/main/.github/what-is-gamescript.png)
 # IMPORTANT NOTE
+### Beta Notice
 We are currently working on GameScript version 0.0.0. The application is in beta and as such, there are likely a number of nasty bugs lurking in wait. If you should encounter any of them, please feel free to log them here on GitHub. 
 
 Also, while we will try to minimize breaking changes, we cannot guarantee their absence as we work to complete the beta.
+
+### Windows Signing
+We haven't yet set up our Windows signing certificate so will likely get a warning the first time you try to open GameScript on Windows. macOS and Linux should not present you with a warning.
 
 ## What is GameScript?
 GameScript is a standalone application for Windows, Mac, and Linux that allows you to craft branching dialogue trees for use in games. We support custom logic to gate access to nodes based on your game state and we also support writing custom logic that executes as your dialogue trees (conversations) run in game.
