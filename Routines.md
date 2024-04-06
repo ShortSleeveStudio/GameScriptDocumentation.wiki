@@ -34,6 +34,8 @@ As you can see, these blocks of code will execute in sequence. The first block e
 #### Lease
 The @lease keyword is used to send your code a reference to a lease. Leases are used to prevent a scheduled block from firing off its exit flags. It won't set it's exit flags until you've released the lease.
 
+##### Note: @lease only works inside of scheduled blocks.
+
 Here's an even more complex example of a series of scheduled blocks that use leases to control the flow of execution.
 ```
 <-
