@@ -13,7 +13,20 @@ GameScript - 0.2.5
 GameScriptUnity - 1.2.5
 ```
 
-## Links
- * [Unity Plugin](https://github.com/ShortSleeveStudio/GameScriptUnity)
- * Unreal Plugin (Coming Soon)
- * Godot Plugin (Coming Later)
+## Unity
+The Unity plugin for GameScript is called [GameEngineUnity](https://github.com/ShortSleeveStudio/GameScriptUnity) and lives on GitHub.
+
+### Installation
+You can install GameEngineUnity using the package manager within Unity. Here's [how to install](https://docs.unity3d.com/Manual/upm-ui-giturl.html) a package using GitHub.
+
+The URL you give the package manager will need to look like this:
+```
+https://github.com/ShortSleeveStudio/GameScriptUnity.git?path=/Packages/studio.shortsleeve.gamescriptunity#v0.0.0
+```
+Where you replace "v0.0.0" with the tag you want to use.
+
+## Unreal
+ * Coming After Beta
+
+## Godot
+ * Coming After Unreal
