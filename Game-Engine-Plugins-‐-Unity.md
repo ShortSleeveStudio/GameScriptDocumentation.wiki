@@ -5,8 +5,30 @@ The Unity plugin for GameScript is called [GameEngineUnity](https://github.com/S
 This guide will take you through the process to downloading our Unity plugin with its demonstration repository, setting up a database, creating your first actor, conversation, and dialogue. See the sections below this quick start to see how to get setup for development of your game.
 
 1. [Setup Database](https://youtu.be/ZA2svNzMtIM)
-  a. Open GameScript! Darkmode is selectable from the top left hamburger menu if you value your eyes.
-
+  1. Open GameScript! Darkmode is selectable from the top left hamburger menu if you value your eyes.
+  2. Select the "Settings" tab.
+  3. We're going to work with SQLite in this tutorial. Select the triple dot dropdown menu under "Database File" and click "New Database". You can name it whatever you wish.
+2. [Create Two Actors](https://youtu.be/FVqgzHBNugs)
+  1. In the settings tab, scroll down to the "Actors" heading.
+  2. Click the "View" button next to the "Player" row in the actors table to open the default actor in the Inspector.
+  3. Here you can rename the default actor. Also, feel free to change the actor's color to whatever you want this actor's nodes to look like in conversation graphs.
+  4. In the actors table, click "Add Actor" to create a new actor.
+  5. Click "View" for the new actor and give it a name too.
+3. [Create a Conversation](https://youtu.be/dSEAWym3ELg)
+  1. Select the "Conversation Finder" tab and click the blue "Add Conversation" button.
+  2. Click the "New Conversation" row in the Conversation Finder to focus on it. This will bring up the newly created conversation in both the Conversation Editor and the Inspector. You should see only one node in the graph; the start node.
+4. [Create Some Dialogue](https://youtu.be/udvjE1ZZa4M)
+  1. In the Conversation Editor, click "Add Node". Note: By default, conversation graphs will automatically organize nodes for you. This feature is toggleable from the cog menu at the top of the Conversation Editor. GameScript will only organize nodes that have connections to other nodes.
+5. [Export the Conversation](https://youtu.be/lBq-yr96fLE)
+  1. Connect the start node to your newly created node.
+  2. Click on the newly created node and go to the inspector to familiarize yourself with all the various data a node can have. "Voice Text" represents the line spoken by the selected node's actor when this node plays. "UI Response Text" represents text that can appear in your game's UI to represent this node as an option when a player is making the decision to play this node. A decision occurs when one node connects two or more other nodes that are spoken by the same actor.
+  3. Create a few more nodes, switching which actor is speaking in the Inspector based on your preference.
+6. [Import the Conversation](https://youtu.be/HP4K9cf4fTc)
+  1. Now that you've written some dialogue, click the "Build" tab (remember, it could be hidden in a dropdown menu if the window is too small).
+  2. Scroll to the "Game" header and click the "Select Location" button to decide where you want to export the conversation data.
+  3. Click the "Export" button. You should see a new file called "HELPER_DB___DO_NOT_SHIP.db" in the directory you selected.
+7. [Play the Conversation in Unity](https://youtu.be/9EynVMizin0)
+  1. To test your conversation, simply open the "SampleScene" and hit the play button.
 
 
 
