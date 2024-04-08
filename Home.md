@@ -16,6 +16,7 @@ Once you’ve crafted a number of conversations, you can export them as an SQLit
 ## Features
 * Graph Editor GUI
   * Auto-Layout
+  * Dockable panes
   * Vertical or horizontal orientations
   * Copy / Paste / Lasso
   * Customize node colors by actor
