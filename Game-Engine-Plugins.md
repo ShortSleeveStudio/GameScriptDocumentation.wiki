@@ -1,3 +1,10 @@
+## Overview
+GameScript's primary export is an SQLite database that each engine we support reads from during development to generate code 
+ and data files your game will use at runtime. Our engine plugins will always be free and open source. Here are the links to our current plugins:
+ - [Unity](https://github.com/ShortSleeveStudio/GameScriptUnity)
+ - Unreal (Coming Soon)
+ - Godot (Coming Later)
+
 ## Versioning
 We use semantic versioning for both GameScript and its game engine plugins. As of our beta release, we plan to maintain compatibility between plugins and GameScript so long as you use versions of both that have same major version.
 
@@ -13,17 +20,7 @@ GameScript - 0.2.5
 GameScriptUnity - 1.2.5
 ```
 
-## Unity
-The Unity plugin for GameScript is called [GameEngineUnity](https://github.com/ShortSleeveStudio/GameScriptUnity) and lives on GitHub.
 
-### Installation
-You can install GameEngineUnity using the package manager within Unity. Here's [how to install](https://docs.unity3d.com/Manual/upm-ui-giturl.html) a package using GitHub.
-
-The URL you give the package manager will need to look like this:
-```
-https://github.com/ShortSleeveStudio/GameScriptUnity.git?path=/Packages/studio.shortsleeve.gamescriptunity#v0.0.0
-```
-Where you replace "v0.0.0" with the tag you want to use.
 
 ## Unreal
  * Coming After Beta
