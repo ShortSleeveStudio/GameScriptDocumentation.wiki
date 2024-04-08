@@ -2,7 +2,7 @@
 The Unity plugin for GameScript is called [GameScriptUnity](https://github.com/ShortSleeveStudio/GameScriptUnity) and lives on GitHub.
 
 ### Quick Start
-This guide will take you through the process to downloading our Unity plugin with its demonstration repository, setting up a database, creating your first actor, conversation, and dialogue. See the sections below this quick start to see how to get setup for development of your game.
+This guide will take you through the process of downloading our Unity plugin with its demonstration repository, setting up a database, creating your first actor, conversation, and dialogue. See the sections below this quick start to see how to get setup for development of your game.
 
 1. [Setup Database](https://youtu.be/ZA2svNzMtIM)
    1. Open GameScript! Darkmode is selectable from the top left hamburger menu if you value your eyes.
