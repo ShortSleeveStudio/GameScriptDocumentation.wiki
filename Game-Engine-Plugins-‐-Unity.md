@@ -70,6 +70,14 @@ Note: The example files within the TestRig directory of GameScriptUnity are not 
 #### Lease.cs
 When you use the keyword @lease within your routines, GameScript will replace it with a Lease struct. Once a lease has been created, Runner will wait until you've released the lease before continuing the conversation. More specifically, Runner will wait until you've released the lease to fire off the exit flags of the scheduled block within your routine that's currently executing. See the documentation for routines for more detail on how this works.
 
+#### ActiveConversation.cs
+The ActiveConversation struct is returned to you from Runner when you start a conversation and serves as a reference to the newly created conversation. ActiveConversation's API exposes several methods for interacting with the running conversation it represents, and it can also be used with some of the methods that are part of Runner's API to interact with the running conversation.
+
+#### Database.cs
+Database is a singleton representing all of your conversation data that's been loaded into memory by Runner (assuming you created a Runner singleton). The primary property of interest is called "Instance" and returns a GameData object containing all of your conversation, localization, actor, and locale data.
+
+Check out the Runtime/Data directory to see all of the data objects you can interact with from your GameScript database (eg. Actor, Conversation, Node, Edge, Locale, Localization, Property, etc.)
+
 #### ActorReference.cs
 ActorReference is a ScriptableObject you can use to reference specific actors you want to look up at runtime.
 
