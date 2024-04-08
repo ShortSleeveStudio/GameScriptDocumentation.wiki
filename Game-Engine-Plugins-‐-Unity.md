@@ -30,8 +30,7 @@ This guide will take you through the process of downloading our Unity plugin wit
 7. [Play the Conversation in Unity](https://youtu.be/9EynVMizin0)
    1. To test your conversation, simply open the "SampleScene" and hit the play button.
 
-
-
+That's the end of this quick start guide. See the sections below to get an understanding for how you might incorporate this plugin into your own project.
 
 ### Installation
 You can install GameEngineUnity using the package manager within Unity. Here's [how to install](https://docs.unity3d.com/Manual/upm-ui-giturl.html) a package using GitHub.
@@ -43,3 +42,30 @@ https://github.com/ShortSleeveStudio/GameScriptUnity.git?path=/Packages/studio.s
 Where you replace "v0.0.0" with the tag you want to use.
 
 ### Usage
+Once the plugin is installed, you can start using it! Here are some of the most important classes you'll be interacting with:
+
+#### Settings.cs
+Settings contains all runtime and editor settings for GameScriptUnity. It has a custom UI you can easily view by selecting the GameScript dropdown from to top bar of the Unity editor.
+
+You'll also use the Settings menu to import your dialogue database and select which folders you'd like generated code and data to go into.
+
+#### Runner.cs
+Runner is a MonoBehaviour that serves as the entry point to starting and stopping conversations, setting flags on running conversations, and listening to conversation events like when a flag is set.
+
+In practice, you'll only want to have a single instance of this MonoBehaviour in your game. We recommend setting it on an object when your game loads, and then calling DontDestroyOnLoad on that object. The Runner has a checkbox to have it do this for you.
+
+Please be aware: one of Runner's responsibilities is to load all of your conversation data into memory during the first frame of Runner's existence (i.e. in Start()). This can be an expensive operation, so it's best not do it in the middle of gameplay.
+
+#### ActorReference.cs
+ActorReference is a ScriptableObject you can use to reference specific actors you want to look up at runtime.
+
+#### ConversationReference.cs
+ConversationReference is a ScriptableObject you can use to reference specific conversations you want to look up at runtime.
+
+#### LocaleReference.cs
+LocaleReference is a ScriptableObject you can use to reference specific locale you want to look up at runtime.
+
+#### LocalizationReference.cs
+LocalizationReferenceis a ScriptableObject you can use to reference specific localizations you want to look up at runtime.
+
+
