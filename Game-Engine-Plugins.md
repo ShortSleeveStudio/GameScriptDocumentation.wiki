@@ -1,7 +1,7 @@
 ## Overview
 GameScript's primary export is an SQLite database that each engine we support reads from during development to generate code 
  and data files your game will use at runtime. Our engine plugins will always be free and open source. Here are the links to our current plugins:
- - [Unity](https://github.com/ShortSleeveStudio/GameScriptUnity)
+ - [Unity](https://github.com/ShortSleeveStudio/GameScriptUnity) - [Documentation](https://github.com/ShortSleeveStudio/GameScriptDocumentation/wiki/Game-Engine-Plugins-%E2%80%90-Unity)
  - Unreal (Coming Soon)
  - Godot (Coming After Unreal)
 
