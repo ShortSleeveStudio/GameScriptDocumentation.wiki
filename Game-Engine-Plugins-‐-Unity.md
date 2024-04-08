@@ -67,6 +67,9 @@ You'll want to implement IRunnerListener so that your UI and game can respond to
 
 Note: The example files within the TestRig directory of GameScriptUnity are not meant to serve as an example of how to write your conversation UI in a performant manner. We create and destroy GameObjects with a frequency not befitting a performant game. The code there exists to serve as an example for how to make use of GameScriptUnity's API. Nothing more.
 
+#### Lease.cs
+When you use the keyword @lease within your routines, GameScript will replace it with a Lease struct. Once a lease has been created, Runner will wait until you've released the lease before continuing the conversation. More specifically, Runner will wait until you've released the lease to fire off the exit flags of the scheduled block within your routine that's currently executing. See the documentation for routines for more detail on how this works.
+
 #### ActorReference.cs
 ActorReference is a ScriptableObject you can use to reference specific actors you want to look up at runtime.
 
