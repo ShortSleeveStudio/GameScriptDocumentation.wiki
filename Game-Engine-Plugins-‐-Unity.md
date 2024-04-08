@@ -56,6 +56,17 @@ In practice, you'll only want to have a single instance of this MonoBehaviour in
 
 Please be aware: one of Runner's responsibilities is to load all of your conversation data into memory during the first frame of Runner's existence (i.e. in Start()). This can be an expensive operation, so it's best not do it in the middle of gameplay.
 
+#### IRunnerListener.cs
+Runner.cs requires an implementation of IRunnerListener in order to function. IRunnerListener has a number of callbacks for the primary events that Runner fires off. Here are some examples:
+ * OnConversationEnter
+ * OnNodeEnter
+ * OnNodeDecision
+ * etc.
+
+You'll want to implement IRunnerListener so that your UI and game can respond to the events of a running conversation. For example, you might want to present your conversation UI when OnConversationEnter is fired. You can see an example of this in action in our GameScriptUnity repository in a called called `ConversationUI`.
+
+Note: The example files within the TestRig directory of GameScriptUnity are not meant to serve as an example of how to write your conversation UI in a performant manner. We create and destroy GameObjects with a frequency not befitting a performant game. The code there exists to serve as an example for how to make use of GameScriptUnity's API.
+
 #### ActorReference.cs
 ActorReference is a ScriptableObject you can use to reference specific actors you want to look up at runtime.
 
