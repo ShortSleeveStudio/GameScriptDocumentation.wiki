@@ -20,11 +20,46 @@ This guide will take you through the process of downloading our Godot plugin wit
    2. Click the "New Conversation" row in the Conversation Finder to focus on it. This will bring up the newly created conversation in both the Conversation Editor and the Inspector. You should see only one node in the graph; the start node.
 4. [Create Some Dialogue](https://youtu.be/udvjE1ZZa4M)
    1. In the Conversation Editor, click "Add Node". Note: By default, conversation graphs will automatically organize nodes for you. This feature is toggleable from the cog menu at the top of the Conversation Editor. GameScript will only organize nodes that have connections to other nodes.
+   2. Connect the start node to your newly created node.
+   3. Click on the newly created node and go to the inspector to familiarize yourself with all the various data a node can have. "Voice Text" represents the line spoken by the selected node's actor when this node plays. "UI Response Text" represents text that can appear in your game's UI to represent this node as an option when a player is making the decision to play this node. A decision occurs when one node connects two or more other nodes that are spoken by the same actor.
+   4. Create a few more nodes, switching which actor is speaking in the Inspector based on your preference.
 5. [Export the Conversation](https://youtu.be/lBq-yr96fLE)
-   1. Connect the start node to your newly created node.
-   2. Click on the newly created node and go to the inspector to familiarize yourself with all the various data a node can have. "Voice Text" represents the line spoken by the selected node's actor when this node plays. "UI Response Text" represents text that can appear in your game's UI to represent this node as an option when a player is making the decision to play this node. A decision occurs when one node connects two or more other nodes that are spoken by the same actor.
-   3. Create a few more nodes, switching which actor is speaking in the Inspector based on your preference.
-6. [Export the Conversation](https://youtu.be/HP4K9cf4fTc)
    1. Now that you've written some dialogue, click the "Build" tab (remember, it could be hidden in a dropdown menu if the window is too small).
    2. Scroll to the "Game" header and click the "Select Location" button to decide where you want to export the conversation data.
    3. Click the "Export" button. You should see a new file called "HELPER_DB___DO_NOT_SHIP.db" in the directory you selected.
+6. [Import the Conversation]()
+   1. Checkout a copy of our [demo repository here](https://github.com/ShortSleeveStudio/GameScriptGodot).
+   2. Download a copy of Godot (4.2.2 or later) that supports C#.
+   3. View the GameScript settings resource file located at: res://addons/GameScriptGodot/Runtime/Resources/GameScriptSettings.tres.
+   4. Specify where you would like the plugin to place generated code, data files, and references (actors, locales, conversations, and localizations)
+   5. Specify the absolute file path to the database file you exported in step 5.
+   6. Click the import button. 
+7. [Play the Conversation in Godot]()
+   1. To test your conversation, open the test scene under res://TestRig/Nodes/TestRig.tscn.
+
+That's the end of this quick start guide. See the sections below to get an understanding for how you might incorporate this plugin into your own project.
+
+### Installation
+This process is a little more clunky than it is for our Unity plugin owing to the fact that we're new to Godot and Godot is not yet as feature complete as Unity or Unreal.
+
+You can install GameEngineGodot by downloading the repository for our Godot plugin located [here](https://github.com/ShortSleeveStudio/GameScriptGodot).
+
+You should be able to just copy the `GameScriptGodot` folder from the plugin repository's addons folder to your own project's addons folder.
+
+### Gotchas
+1. The main data file that the Godot plugin for GameScript generates is called GameScript.dat. When you import your database, this file will be deposited in whichever directory you specified in the GameScript settings Resource. The actual file will live in `<path you specified>/Data/GameScript.dat`. You must add this file to the list of explicitly exported resources for your build. You can do this in the Project->Export menu under the "Resources" tab that will show up once you've created a preset. You can read more about this process [here](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html#resource-options). 
+### Usage
+Once the plugin is installed, you can start using it! Here are some of the most important classes you'll be interacting with:
+
+#### GameScriptSettings.cs
+Settings contains all runtime and editor settings for GameScriptUnity.
+
+You'll also use the Settings menu to import your dialogue database and select which folders you'd like generated code and data to go into.
+
+#### Runner.cs
+Runner is a Node that serves as the entry point to starting and stopping conversations, setting flags on running conversations, and listening to conversation events like when a flag is set.
+
+In practice, you'll only want to have a single instance of this Node in your game. We recommend using Godot's Autoload functionality to create a singleton. You can read more about [Autoloads](https://docs.godotengine.org/en/stable/tutorials/scripting/singletons_autoload.html) here.
+
+In our demo repository, you can see we created an Autoloaded resource called GameScriptRunner.tscn under `res://TestRig/GameScriptRunner.tscn`. If you open Project->Project Settings and click the Autoload tab, you can see where we created our Autoload.
+
