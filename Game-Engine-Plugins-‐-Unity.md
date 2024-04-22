@@ -19,14 +19,19 @@ This guide will take you through the process of downloading our Unity plugin wit
    2. Click the "New Conversation" row in the Conversation Finder to focus on it. This will bring up the newly created conversation in both the Conversation Editor and the Inspector. You should see only one node in the graph; the start node.
 4. [Create Some Dialogue](https://youtu.be/udvjE1ZZa4M)
    1. In the Conversation Editor, click "Add Node". Note: By default, conversation graphs will automatically organize nodes for you. This feature is toggleable from the cog menu at the top of the Conversation Editor. GameScript will only organize nodes that have connections to other nodes.
+   2. Connect the start node to your newly created node.
+   3. Click on the newly created node and go to the inspector to familiarize yourself with all the various data a node can have. "Voice Text" represents the line spoken by the selected node's actor when this node plays. "UI Response Text" represents text that can appear in your game's UI to represent this node as an option when a player is making the decision to play this node. A decision occurs when one node connects two or more other nodes that are spoken by the same actor.
+   4. Create a few more nodes, switching which actor is speaking in the Inspector based on your preference.
 5. [Export the Conversation](https://youtu.be/lBq-yr96fLE)
-   1. Connect the start node to your newly created node.
-   2. Click on the newly created node and go to the inspector to familiarize yourself with all the various data a node can have. "Voice Text" represents the line spoken by the selected node's actor when this node plays. "UI Response Text" represents text that can appear in your game's UI to represent this node as an option when a player is making the decision to play this node. A decision occurs when one node connects two or more other nodes that are spoken by the same actor.
-   3. Create a few more nodes, switching which actor is speaking in the Inspector based on your preference.
-6. [Import the Conversation](https://youtu.be/HP4K9cf4fTc)
    1. Now that you've written some dialogue, click the "Build" tab (remember, it could be hidden in a dropdown menu if the window is too small).
    2. Scroll to the "Game" header and click the "Select Location" button to decide where you want to export the conversation data.
    3. Click the "Export" button. You should see a new file called "HELPER_DB___DO_NOT_SHIP.db" in the directory you selected.
+6. [Import the Conversation](https://youtu.be/HP4K9cf4fTc)
+   1. Checkout a copy of our [demo repo here](https://github.com/ShortSleeveStudio/GameScriptUnity).
+   2. Select the "Tools" menu and open GameScript Settings.
+   3. Select a folder for the plugin to put generated code from your routines.
+   4. Select a folder for the plugin to put your final game data. This must be inside of the StreamingAssets folder.
+   5. Import the database you just exported in step 5.
 7. [Play the Conversation in Unity](https://youtu.be/9EynVMizin0)
    1. To test your conversation, simply open the "SampleScene" and hit the play button.
 
