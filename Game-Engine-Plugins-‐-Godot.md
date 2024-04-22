@@ -27,14 +27,14 @@ This guide will take you through the process of downloading our Godot plugin wit
    1. Now that you've written some dialogue, click the "Build" tab (remember, it could be hidden in a dropdown menu if the window is too small).
    2. Scroll to the "Game" header and click the "Select Location" button to decide where you want to export the conversation data.
    3. Click the "Export" button. You should see a new file called "HELPER_DB___DO_NOT_SHIP.db" in the directory you selected.
-6. [Import the Conversation]()
+6. [Import the Conversation](https://youtu.be/bIa7ym_-Ozk)
    1. Checkout a copy of our [demo repository here](https://github.com/ShortSleeveStudio/GameScriptGodot).
    2. Download a copy of Godot (4.2.2 or later) that supports C#.
    3. View the GameScript settings resource file located at: res://addons/GameScriptGodot/Runtime/Resources/GameScriptSettings.tres.
    4. Specify where you would like the plugin to place generated code, data files, and references (actors, locales, conversations, and localizations)
    5. Specify the absolute file path to the database file you exported in step 5.
    6. Click the import button. 
-7. [Play the Conversation in Godot]()
+7. [Play the Conversation in Godot](https://youtu.be/LiG0KctDTLI)
    1. To test your conversation, open the test scene under res://TestRig/Nodes/TestRig.tscn.
 
 That's the end of this quick start guide. See the sections below to get an understanding for how you might incorporate this plugin into your own project.
