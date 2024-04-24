@@ -36,10 +36,13 @@ Once you’ve crafted a number of conversations, you can export them as an SQLit
   * When you use Postgres as the backend, GameScript supports multiple users at the same time.
 
 ## Supported Platforms
-GameScript currently runs on the following operating systems.
+GameScript editor currently runs on the following operating systems.
 | Platform      | Versions                                                               |
 | ------------- | -------------                                                          |
 | Windows       | 7 and above                                                            |
 | macOS         | Catalina 10.15 or later                                                |
 | Linux         | 64-bit Ubuntu 18.04+, Debian 10+, openSUSE 15.5+, or Fedora Linux 38+  |
 
+GameScript plugins for Unity/Godot should work for PC / Mac / Linux / Android / iOS. In order to make them work for consoles, you would need to modify Database.cs so that it uses the filesystem APIs provided by the individual console manufacturers to load the GameScript.dat file.
+
+We are not allowed to share console API source code and so we can't share examples. But, in the future, we may modify Database.cs so that it's more extensible.
