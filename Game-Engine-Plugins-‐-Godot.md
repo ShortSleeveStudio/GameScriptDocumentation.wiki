@@ -89,6 +89,20 @@ Database is a singleton representing all of your conversation data that's been l
 
 Check out the Runtime/Data directory to see all of the data objects you can interact with from your GameScript database (eg. Actor, Conversation, Node, Edge, Locale, Localization, Property, etc.)
 
+The following "Reference" classes all contain a single uint field, "Id", that represents the unique ID for the resource that reference represents. These are used to look up game data at runtime. 
+
+For instance, with a LocalizationReference, you can find the corresponding localization as follows:
+```
+// Find Localization
+Localization localization = Database.Instance.FindLocalization(localizationReference.Id);
+
+// Find Locale
+Locale locale = Database.Instance.FindLocale(localeReference.Id);
+
+// Grab Correct Localization String
+string localizedString = localization.GetLocalization(locale);
+```
+
 #### ActorReference.cs
 ActorReference is a Resource you can use to reference specific actors you want to look up at runtime.
 
